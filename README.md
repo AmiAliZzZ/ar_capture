@@ -7,7 +7,7 @@
 A standalone zone capture game mode for FiveM with a red and black React interface, parachute drops and an in-game admin panel.
 
 ![FiveM](https://img.shields.io/badge/FiveM-resource-ff1a2b?style=for-the-badge&labelColor=0d0203)
-![Version](https://img.shields.io/badge/version-3.1.0-ff1a2b?style=for-the-badge&labelColor=0d0203)
+![Version](https://img.shields.io/badge/version-1.0.0-ff1a2b?style=for-the-badge&labelColor=0d0203)
 ![Lua](https://img.shields.io/badge/Lua-5.4-ff1a2b?style=for-the-badge&labelColor=0d0203)
 ![React](https://img.shields.io/badge/React-18-ff1a2b?style=for-the-badge&labelColor=0d0203)
 
